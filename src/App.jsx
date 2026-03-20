@@ -828,7 +828,7 @@ function MapScreen({ destination, destCoords, onBack }) {
 
   // Build Google Maps embed URL
   const destQuery = destination ? encodeURIComponent(destination + " tourist places") : "Chennai";
-  const mapSrc = `https://www.google.com/maps/embed/v1/search?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFmBwa&q=tourist+places+in+${destQuery}&zoom=12`;
+  const mapSrc = "";
 
   return (
     <Shell bg={C.mist}>
